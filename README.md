@@ -137,6 +137,7 @@ The later [visual-refinement trial](validation/REFINEMENT-TEST.md) tests CSS-onl
 | [Section interview reference](human-taste/references/section-interview.md) | Conditional prompts and examples for page sections |
 | [Decision and brief reference](human-taste/references/decision-and-brief.md) | Decision record and approval brief |
 | [Visual refinement reference](human-taste/references/visual-refinement.md) | Baselines, reference study, correction passes, before/after review, and stopping criteria |
+| [Reference patterns](human-taste/references/reference-patterns.md) | Optional composition, visual harmony, and footer patterns distilled from design references |
 | [Codex metadata](human-taste/agents/openai.yaml) | Display name and example invocation |
 | [Validation report](validation/LIVE-TESTS.md) | Executed checks, limitations, and reproduction instructions |
 | `validation/fixtures/`, `validation/browser/`, `validation/screenshots/` | Demo sources, browser test code/results, and actual captures |
