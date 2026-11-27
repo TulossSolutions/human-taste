@@ -21,7 +21,7 @@ The repository contains the skill and its test examples. It is not a mandatory w
 
 ## Decide whether it fits your task
 
-Use Human Taste for a new website, substantial visual redesign, or staged refinement of an existing screen. Choose guided decisions, detailed section-by-section collaboration, or agent-led exploration.
+Use Human Taste for a new website, read-only design or live-URL audit, substantial visual redesign, or staged refinement of an existing screen. Choose guided decisions, detailed section-by-section collaboration, or agent-led exploration.
 
 Bring an existing brand system or approved design if you have one. The agent preserves settled choices and asks only about meaningful gaps. A small fix stays a small fix; it does not trigger a complete interview.
 
@@ -137,7 +137,9 @@ The later [visual-refinement trial](validation/REFINEMENT-TEST.md) tests CSS-onl
 | [Section interview reference](human-taste/references/section-interview.md) | Conditional prompts and examples for page sections |
 | [Decision and brief reference](human-taste/references/decision-and-brief.md) | Decision record and approval brief |
 | [Visual refinement reference](human-taste/references/visual-refinement.md) | Baselines, reference study, correction passes, before/after review, and stopping criteria |
+| [Design audit reference](human-taste/references/design-audit.md) | Read-only critique protocol for live URLs, local screens, and design mockups |
 | [Reference patterns](human-taste/references/reference-patterns.md) | Optional composition, visual harmony, and footer patterns distilled from design references |
+| [Design auditor agent](human-taste/agents/design-auditor.md) | Independent read-only critic for design and live-URL audits |
 | [Codex metadata](human-taste/agents/openai.yaml) | Display name and example invocation |
 | [Validation report](validation/LIVE-TESTS.md) | Executed checks, limitations, and reproduction instructions |
 | `validation/fixtures/`, `validation/browser/`, `validation/screenshots/` | Demo sources, browser test code/results, and actual captures |

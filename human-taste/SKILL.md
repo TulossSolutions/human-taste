@@ -1,6 +1,6 @@
 ---
 name: human-taste
-description: Design, build, or visually refine distinctive websites through project-aware art direction, an adaptive creative interview, and an approved brief. Use for new websites, substantial visual redesign, or staged refinement of an existing screen. For small fixes or an already approved design, preserve the direction and skip the full interview.
+description: Design, audit, build, or visually refine distinctive websites through project-aware art direction, an adaptive creative interview, and an approved brief. Use for new websites, read-only design or live-URL audits, substantial visual redesigns, or staged refinement of an existing screen. For small fixes or an already approved design, preserve the direction and skip the full interview.
 license: CC-BY-4.0
 metadata:
   short-description: Collaborative art direction for distinctive websites
@@ -17,6 +17,7 @@ Read available project instructions, existing content, brand assets, supplied re
 - **New site or substantial redesign with open direction:** use the interview below.
 - **Existing brand system:** treat its rules as constraints; explore the choices still open.
 - **Refine an existing screen or site:** preserve its purpose, approved direction, content, stack, and required functionality. Read [references/visual-refinement.md](references/visual-refinement.md) for baseline capture, a bounded refinement brief, ordered correction passes, and before/after review. Do not restart the full creative interview unless direction is genuinely open.
+- **Audit an existing design or live URL (read-only):** inspect the live page, local screen, or supplied mockups without modifying code. Read [references/design-audit.md](references/design-audit.md) for live-URL capture limits, the ordered audit rubric, and the prioritized report format. Do not edit files or start a redesign interview unless the user asks to act on the findings.
 - **Already approved brief:** resume from that brief, resolving only material gaps. Do not demand a new interview or approval of unchanged scope.
 - **Small fix:** make the requested change within the existing design. Do not turn a spacing correction, copy edit, or component fix into art direction.
 - **Brief or exploration only:** stop at the requested deliverable. Approval of a direction is not permission to build unless building is requested.
